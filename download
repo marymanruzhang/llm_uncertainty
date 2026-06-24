@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets/config
+.env
+.env.*
+credentials.json
+token.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+.lock
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# Large local-only folders, if you create them later
+scratch/
+tmp/
+archive_local/
+
+# Important:
+# Do NOT ignore result/data file extensions here.
+# This repo is meant to store experiment outputs directly, including CSV, XLSX, JSON, TXT, and PKL files.
